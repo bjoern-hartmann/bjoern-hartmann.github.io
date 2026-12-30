@@ -86,7 +86,7 @@ permalink: /
       </p>
       <p>
         <i class="fa fa-file-alt fa-fw"></i>
-        <a href="/files/Academic_CV.pdf" target="_blank" rel="noopener">CV</a>
+        <a href="/files/academic_cv_Hartmann.pdf" target="_blank" rel="noopener">CV</a>
       </p>
     </div>
   </section>
